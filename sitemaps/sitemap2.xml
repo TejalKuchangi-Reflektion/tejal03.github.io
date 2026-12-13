@@ -30,4 +30,10 @@ This XML file does not appear to have any style information associated with it. 
 <changefreq>daily</changefreq>
 <priority>0.8</priority>
 </url>
+<url>
+<loc>https://www.shopify.com/website</loc>
+<lastmod>2026-01-07</lastmod>
+<changefreq>daily</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>
